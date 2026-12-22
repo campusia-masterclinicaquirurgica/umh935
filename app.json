@@ -1,0 +1,77 @@
+{
+  "slug": "umh935",
+  "name": "umh935",
+  "tagline": "Metodología de la investigación II (UMH 935)",
+  "description": "Siete laboratorios sobre ensayos clínicos, medidas de impacto, pruebas diagnósticas, tamaño muestral, cuestionarios y validez; práctica de datos de un ensayo ficticio con sintaxis de SPSS y Python; redacción de resultados como en un artículo y simulacro de examen. Asignatura Metodología de la investigación II del Máster Universitario en Investigación Clínica y Quirúrgica de la UMH.",
+  "eyebrow": "UMH 935 · Máster Universitario en Investigación Clínica y Quirúrgica",
+  "h1": "Del ensayo *al artículo que lo cuenta*",
+  "lede": "Siete laboratorios, un ensayo ficticio para analizar y un simulacro de examen.",
+  "logo_icon": "search",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js",
+    "sims.js",
+    "practica.js",
+    "inicio.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh935 · Research methodology II"
+    },
+    "pt": {
+      "title": "umh935 · Metodologia da investigação II"
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Blanca Juana Lumbreras Lacarra",
+      "orcid": "0000-0003-1665-0860",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Lucy Anne Parker",
+      "orcid": "0000-0002-2362-4057",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Javier Muriel Serrano",
+      "orcid": "0000-0003-0048-9451",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Elisa Chilet Rosell",
+      "orcid": "0000-0002-9091-7255",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Marta Puig García",
+      "orcid": "0000-0003-3259-9524",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    }
+  ],
+  "python": true
+}
